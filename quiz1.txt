@@ -1,0 +1,3 @@
+Assuming the letter "E" is the most frequent in the english language, decrypt the following ciphertext from the Caesar Cipher.
+
+MDMZ GFMZAMZQMV QV AMKZMB KWLMU LMWVBABZMABM BPM MAAUMKM WN NZMYYCVMG IZTMQAQA. MDMZ TMBBMZ MVBZMZM QV BPM UMUUIOM PMTXA LMUMKB BPM PQLLMV XI BBMZVA.
